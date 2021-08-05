@@ -29,6 +29,10 @@ PostgreSQL (SQL:2011, SQL:2008, SQL:2003, SQL:1999, and SQL-92 Standard) Parser,
 https://github.com/blastrain/vitess-sqlparser  
 simply SQL Parser for Go ( powered by vitess and TiDB )
 
+**pingcap/parser**  
+https://github.com/pingcap/parser  
+A MySQL Compatible SQL Parser
+
 **Public github repositories, that has `sql-parser` tag. 68 as of 2021-08-05**  
 https://github.com/topics/sql-parser
 
