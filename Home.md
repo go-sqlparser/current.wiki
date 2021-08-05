@@ -14,6 +14,7 @@ Languages: JavaScript
 
 **kyleconroy/sqlc**  
 https://github.com/kyleconroy/sqlc  
+https://conroy.org/introducing-sqlc  
 Generate type safe Go from SQL
 
 **i-sevostyanov/NanoDB**  
