@@ -155,8 +155,8 @@ How non terminals are defined? We are going to see it in the next section.
 
 An EBNF grammar is substantially a list of production rules. Each production rule tells us how a non-terminal can be composed. We are now going to see the different elements that we can use in such rules.[](https://tomassetti.me/category/language-engineering/parsing/)
 
-.
-.
+.  
+.  
 .
 
 ### Syntactic vs Semantic Validity
