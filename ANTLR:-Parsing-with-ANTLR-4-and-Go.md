@@ -130,7 +130,7 @@ The order the rules are visited is completely driven by the Parser, and thus the
 
 Learning how to write a grammar may be daunting, but there are many resources for help. The author of ANTLR, [Terence Parr](http://parrt.cs.usfca.edu/), has [published a book](https://pragprog.com/book/tpantlr2/the-definitive-antlr-4-reference), with some of the content freely available on [antlr.org](http://antlr.org/).
 
-If you don't want to write your own grammar, there are many [pre-written grammars available](https://github.com/antlr/grammars-v4). Including grammars for CSS, HTML, SQL, etc, as well many popular programming languages. To make it easier, I have [generated parsers](https://github.com/bramp/antlr4-grammars) for all those available grammars, making them as easy to use just by importing.
+If you don't want to write your own grammar, there are many [pre-written grammars available](https://github.com/antlr/grammars-v4). Including grammars for CSS, HTML, [SQL](https://github.com/antlr/grammars-v4/blob/master/sql/tsql/TSqlParser.g4), etc, as well many popular programming languages. To make it easier, I have [generated parsers](https://github.com/bramp/antlr4-grammars) for all those available grammars, making them as easy to use just by importing.
 
 A quick example of using one of the pre-generated grammars:
 
