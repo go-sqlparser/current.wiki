@@ -91,10 +91,8 @@ We are going to see some examples of grammars taken from a [list available on gi
 
 Note also that for each language you could have different equivalent grammars. So for the same languages you could find grammars which are not exactly the same and yet they are correct anyway.
 
-### An EBNF Grammar for HTML
-
-
-### An EBNF Grammar for TinyC
+* [An EBNF Grammar for HTML](https://tomassetti.me/ebnf/#chapter5)
+* [An EBNF Grammar for TinyC](https://tomassetti.me/ebnf/#chapter6)
 
 ## How We Typically Define a Grammar Using EBNF?
 
