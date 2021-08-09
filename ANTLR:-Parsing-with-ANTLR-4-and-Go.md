@@ -88,19 +88,44 @@ The Listener then allows us to make use of the the parsed input. As mentioned ea
 
 Let’s move onto an example of using this generated code, starting with the Lexer.
 
-
+`// example1.go`  
 .  
 .  
 .
+
+The lexer is then used to consume all the tokens from the input, printing them one by one. This wouldn’t normally be necessary but we do this for demonstrative purposes. 
+
+```
+$ go run example1.go
+NUMBER ("1")
+ADD ("+")
+NUMBER ("2")
+MUL ("*")
+NUMBER ("3")
+```
+
+- Each token has two main components, the TokenType, and the Text. The TokenType is a simple integer representing the type of token, while the Text is literally the text that made up this token. 
+- All the TokenTypes are defined at the end of calc_lexer.go, with their string names stored in the SymbolicNames slice.
+
 
 ## Using the Parser
 
 The Lexer on its own is not very useful, so the example can be modified to also use the Parser and Listener:
 
-
+`// example2.go`  
 .  
 .  
 .
+
+Note, the [`Walk`](https://godoc.org/github.com/antlr/antlr4/runtime/Go/antlr#ParseTreeWalker.Walk) function does not return anything.
+e.g., parsed such as some kind of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree) (abstract syntax tree), but instead the Listener receives event as the parsing occurs. This is similar in concept to [SAX](https://en.wikipedia.org/wiki/Simple_API_for_XML) style parsers for XML. Event-based parsing can sometimes be harder to use, but it has many advantages. For example, the parser can be very memory efficient as previously parsed rules can be discarded once they are no longer needed. The parser can also be aborted early if the programmer wishes to.
+
+But so far, this example doesn't do anything beyond ensuring the input can be parsed without error. To add logic, we must extend the `calcListener` type. The `calcListener` has an embedded `BaseCalcListener`, which is a helper type, that provides empty methods for all those defined in in the `CalcListener` interface.
+
+- There is an Enter and Exit function for each rule found in the grammar. 
+- As the input is walked, the Parser calls the appropriate function on the listener, to indicate when the rule starts and finishes being evaluated.
+
+
 
 ## Adding the logic
 
@@ -124,7 +149,7 @@ Following the algorithm, the parsing of `1 + 2 * 3` would work like so.
 3. Then the number 1 would visited and pushed onto the stack.
 4. Finally AddSub would be visited, popping the 1 and the 6 from the stack, placing the result 7 back.
 
-The order the rules are visited is completely driven by the Parser, and thus the grammar.
+**The order the rules are visited is completely driven by the Parser, and thus the grammar.**
 
 ## More grammars
 
