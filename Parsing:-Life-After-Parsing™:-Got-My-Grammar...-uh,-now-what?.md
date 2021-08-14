@@ -1,6 +1,6 @@
 **NOTE:** The following article is excerpted from 
 
-Life After Parsing™: Got My Grammar... uh, now what?  
+**Life After Parsing™: Got My Grammar... uh, now what?**  
 http://www.semdesigns.com/Products/DMS/LifeAfterParsing.html
 
 while removing the _"advertisement"_ part. 
