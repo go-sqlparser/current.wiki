@@ -188,8 +188,6 @@ Before starting, just to give you an idea of what we have to deal with, this is 
 .  
 .
 
-* [Try to Parse for Your Application](https://tomassetti.me/parsing-sql/#chapter15)
-* [Writing a (Very Partial) Grammar](https://tomassetti.me/parsing-sql/#chapter16)
 * [Designing a Partial Grammar](https://tomassetti.me/parsing-sql/#chapter17)
 * [How to Ignore Stuff](https://tomassetti.me/parsing-sql/#chapter18)
 * [The Cognizant Way of Ignoring Stuff](https://tomassetti.me/parsing-sql/#chapter19)
