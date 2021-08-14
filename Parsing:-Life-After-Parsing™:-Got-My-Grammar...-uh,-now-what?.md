@@ -3,7 +3,8 @@
 **Life After Parsing™: Got My Grammar... uh, now what?**  
 http://www.semdesigns.com/Products/DMS/LifeAfterParsing.html
 
-while removing the _"advertisement"_ part. 
+while removing the _"advertisement"_ part, as the counter-argument to blogs like  
+[Parsing Any Language in Java in 5 Minutes Using ANTLR: for Example Python](https://tomassetti.me/parsing-any-language-in-java-in-5-minutes-using-antlr-for-example-python/).
 
 As to whether DMS or the [GLR parser](http://en.wikipedia.org/wiki/GLR_parser) should be considered, I agree with the first comment from
 
