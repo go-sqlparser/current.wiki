@@ -69,19 +69,17 @@ Actual SQL implementations come with procedural extensions that implement some f
 
 ```sql
 DECLARE
-
-var NUMBER;
-
+    var NUMBER;
 BEGIN
-/\*N.B. for loop variables in pl/sql are new declarations, with scope only inside the loop \*/
-FOR var IN0 .. 10LOOP
-DBMS\_OUTPUT.PUT\_LINE(var);
-ENDLOOP;
-IF (var IS NULL) THEN
-DBMS\_OUTPUT.PUT\_LINE('var is null');
-ELSE
-DBMS\_OUTPUT.PUT\_LINE('var is not null');
-ENDIF;
+     /*N.B. for loop variables in pl/sql are new declarations, with scope only inside the loop */
+     FOR var IN 0 .. 10 LOOP
+          DBMS_OUTPUT.PUT_LINE(var);
+     END LOOP;
+     IF (var IS NULL) THEN
+          DBMS_OUTPUT.PUT_LINE('var is null');
+     ELSE
+          DBMS_OUTPUT.PUT_LINE('var is not null');
+     END IF;
 END;
 ```
 
