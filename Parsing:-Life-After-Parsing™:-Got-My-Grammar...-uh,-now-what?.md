@@ -1,9 +1,25 @@
 **NOTE:** The following article is excerpted from 
 
-**Life After Parsing™: Got My Grammar... uh, now what?**  
+Life After Parsing™: Got My Grammar... uh, now what?  
 http://www.semdesigns.com/Products/DMS/LifeAfterParsing.html
 
 while removing the _"advertisement"_ part. 
+
+As to whether DMS or the [GLR parser](http://en.wikipedia.org/wiki/GLR_parser) should be considered, I agree with the first comment from
+
+**Which is better, ANTLR or JavaCC?**  
+https://qr.ae/pGOyEY
+
+which is quoted below:
+
+> This, IMHO, does not answer Bhautik's question, which is comparing ANTLR and JavaCC, because neither of the two is GLR parsers. I.e., the answer missed the point and is totally irrelevant.
+> 
+> The [GLR parser](https://en.wikipedia.org/wiki/GLR_parser) might have some advantages over the [LL parser](https://en.wikipedia.org/wiki/LL_parser), but "if you want to parse complex things like computer source code", you most often don't need [GLR parser](https://en.wikipedia.org/wiki/GLR_parser), just [LL parser](https://en.wikipedia.org/wiki/LL_parser) would be good enough. As we all know, introducing more complexity without solving any problem is not necessary but unwise.
+> 
+> Such important information missing from the answer give me the impression that it is more an advertisement toward the specific commercial tool mentioned in both (and the only two) links, if it is not misleading.
+
+
+## Life After Parsing™: Got My Grammar... uh, now what?
 
 It is astonishing how often people think that the key to building a tool to process a computer (or [domain-specific](http://www.semdesigns.com/Products/DMS/DomainSpecificLanguage.html?Home=LifeAfterParsing)) language is to _get a parser_.
 
@@ -50,8 +66,7 @@ Lets examine the necessary tool-supporting mechanism in a bit more detail. What 
 
 * Lexing and Parsing (still necessary!)
   * _Lexical Capture:_ It is classic to perform [lexical analysis](http://en.wikipedia.org/wiki/Lexical_analysis) of the source code, e.g., to break up the stream of input characters into _tokens_ that represent the conceptual elements of a program: identifiers, numbers, keywords, comments, strings, even whitespace. That idea still generally holds. It is also classic to build a hand-coded lexer or use Flex to accomplish this, and process the ASCII characters in files that made up all the languages we knew and loved, and in fact still dominate Western programming. But for highly evolved legacy languages, and modern languages, you need to process possibly many character representations (Katakana in comments in C, anyone?) including Unicode, convert numbers to floating point without losing precision, capture numbers with possibly arbitrarily large precision, handle keywords that might be identifiers (PL/1 is famous: every keyword can be an identifier!), etc.  
-  
-[DMS provides libraries and tools to handle all of these issues](http://www.semdesigns.com/Products/DMS/DMSLexers.html?Home=LifeAfterParsing). The DMS lexer handles ...  
+  [DMS provides libraries and tools to handle all of these issues](http://www.semdesigns.com/Products/DMS/DMSLexers.html?Home=LifeAfterParsing). The DMS lexer handles ...  
   * _Parsing:_ It is surprising that the choice of parser is often made without regard to the language being parsed, often some parser generator whose major property is that is convenient to download (e.g, Bison, ANTLR, ...). If your language requires a lot of lookahead, an LL(1) parser is going to be a very painful choice; if your language has ambiguities, a parser generator that can only produce one parse will be trouble (consider parsing C++). But when parsing real languages, it is hard to know what issues the parser faces until you are done building the parser, because you don't know what the grammar will be until it can basically parse everything. And the manuals lie about what is legal. What this suggests is you should simply use a very strong parsing technology to avoid as much of this pain as you can.  
   
 DMS uses a [GLR parser](http://en.wikipedia.org/wiki/GLR_parser), which means it handles arbitrary lookahead and ambiguous grammars with aplomb. Arbitrary semantic reduction conditions allow DMS parsers to ...  
