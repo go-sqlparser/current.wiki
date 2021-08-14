@@ -14,7 +14,7 @@ which is quoted below:
 
 > This, IMHO, does not answer Bhautik's question, which is comparing ANTLR and JavaCC, because neither of the two is GLR parsers. I.e., the answer missed the point and is totally irrelevant.
 > 
-> The [GLR parser](https://en.wikipedia.org/wiki/GLR_parser) might have some advantages over the [LL parser](https://en.wikipedia.org/wiki/LL_parser), but "if you want to parse complex things like computer source code", you most often don't need [GLR parser](https://en.wikipedia.org/wiki/GLR_parser), just [LL parser](https://en.wikipedia.org/wiki/LL_parser) would be good enough. As we all know, introducing more complexity without solving any problem is not necessary but unwise.
+> The [GLR parser](https://en.wikipedia.org/wiki/GLR_parser) might have some advantages over the [LL parser](https://en.wikipedia.org/wiki/LL_parser), but _"if you want to parse complex things like computer source code"_, you most often don't need [GLR parser](https://en.wikipedia.org/wiki/GLR_parser), just [LL parser](https://en.wikipedia.org/wiki/LL_parser) would be good enough. As we all know, introducing more complexity without solving any problem is not necessary but unwise.
 > 
 > Such important information missing from the answer give me the impression that it is more an advertisement toward the specific commercial tool mentioned in both (and the only two) links, if it is not misleading.
 
