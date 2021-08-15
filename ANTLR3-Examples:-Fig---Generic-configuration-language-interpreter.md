@@ -1,7 +1,7 @@
 # Fig - Generic configuration language interpreter
 https://theantlrguy.atlassian.net/wiki/spaces/ANTLR3/pages/2687365/Fig+-+Generic+configuration+language+interpreter
 
-Created by TerenceP  
+Created by [TerenceP](https://theantlrguy.atlassian.net/wiki/people/557058:b4733a69-06fd-4cd9-80aa-926f25a5f1d8?ref=confluence&src=profilecard)   
 Last updated: Jun 18, 2007
 
 Introduction
