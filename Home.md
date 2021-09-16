@@ -33,9 +33,9 @@ simply SQL Parser for Go ( powered by vitess and TiDB )
 https://github.com/pingcap/parser  
 A MySQL Compatible SQL Parser
 
-**Public github repositories, that has `sql-parser` tag. 68 as of 2021-08-05**  
+**Public github repositories, that has `sql-parser` tag.** 68 as of 2021-08-05,  67 as of 2021-09-15  
 https://github.com/topics/sql-parser
 
-**Public repositories, that has `ddl-parser` tag. 7 as of 2021-08-05**  
-https://github.laobiao.workers.dev/topics/ddl-parser
+**Public repositories, that has `ddl-parser` tag.** 7 as of 2021-08-05 & 2021-09-15  
+https://github.com/topics/ddl-parser
 
