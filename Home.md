@@ -2,6 +2,7 @@
 
 - The [go-sqlparser](https://github.com/go-sqlparser/) collection collects sql-parsing tools/libs mainly in Go. 
 - The current focus is to collect those stopped / staled projects in case they vanish from the earth. 
+- Here is the list of [Currently Collected Projects](https://github.com/go-sqlparser/current/wiki/List:-Currently-Collected-Projects).
 
 ## Current projects 
 
