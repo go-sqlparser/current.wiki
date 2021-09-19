@@ -177,7 +177,7 @@ SQLite or SQL-92 Parser implemented in Go
 
 <a name="sqlpparser"/>**sqlpparser** (Go)  
 https://github.com/go-sqlparser/sqlpparser  
-A simple (limited) SQL Parser
+A simple (limited) SQL Parser in Peg
 
 <a name="SQLServerMetadata"/>**SQLServerMetadata** (C#)  
 https://github.com/go-sqlparser/SQLServerMetadata  
