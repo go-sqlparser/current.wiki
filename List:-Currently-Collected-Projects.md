@@ -10,6 +10,7 @@
 - [compiler (Go)](#compiler)
 - [current (Go)](#current)
 - [dot4j (Java)](#dot4j)
+- [erd-go (Go)](#erd-go)
 - [gisp (Go)](#gisp)
 - [go-antlr-collections (Java)](#go-antlr-collections)
 - [go-antlr-practices (Go)](#go-antlr-practices)
@@ -22,6 +23,7 @@
 - [LanguageWithGoAndAntlr (Go)](#LanguageWithGoAndAntlr)
 - [leg (Go)](#leg)
 - [lexer (JavaScript)](#lexer)
+- [minio (Go)](#minio)
 - [mson (Go)](#mson)
 - [peg (Go)](#peg)
 - [Petri-Nets-Visualisation (C#)](#Petri-Nets-Visualisation)
@@ -39,6 +41,7 @@
 - [SQLServerMetadata (C#)](#SQLServerMetadata)
 - [sqlvalidator (Go)](#sqlvalidator)
 - [te (Go)](#te)
+- [vitess-sqlparser (Go)](#vitess-sqlparser)
 - [yacc-examples (Go)](#yacc-examples)
 
 ### Details
@@ -75,6 +78,10 @@ Current Collections
 https://github.com/go-sqlparser/dot4j  
 A Java library for GraphViz DOT which enables both read and write of DOT files
 
+<a name="erd-go"/>**erd-go** (Go)  
+https://github.com/go-sqlparser/erd-go  
+Translates a plain text description of a relational database schema to a graphical entity-relationship diagram.(convert to dot file)
+
 <a name="gisp"/>**gisp** (Go)  
 https://github.com/go-sqlparser/gisp  
 Simple LISP in Go
@@ -109,7 +116,7 @@ GVA System, Graphviz Analyer System, from a Graphviz file to output the underlyi
 
 <a name="jsonpath"/>**jsonpath** (Go)  
 https://github.com/go-sqlparser/jsonpath  
-No description
+jsonpath cli in Go
 
 <a name="LanguageWithGoAndAntlr"/>**LanguageWithGoAndAntlr** (Go)  
 https://github.com/go-sqlparser/LanguageWithGoAndAntlr  
@@ -122,6 +129,10 @@ Leg grammar in Go, derived from Peg
 <a name="lexer"/>**lexer** (JavaScript)  
 https://github.com/go-sqlparser/lexer  
 Example of Rob Pike's Lexical Scanning in Go on JavaScript
+
+<a name="minio"/>**minio** (Go)  
+https://github.com/go-sqlparser/minio  
+High Performance, Kubernetes Native Object Storage
 
 <a name="mson"/>**mson** (Go)  
 https://github.com/go-sqlparser/mson  
@@ -190,6 +201,10 @@ Validates SQL against different dialects
 <a name="te"/>**te** (Go)  
 https://github.com/go-sqlparser/te  
 Package te implements temporal expressions.
+
+<a name="vitess-sqlparser"/>**vitess-sqlparser** (Go)  
+https://github.com/go-sqlparser/vitess-sqlparser  
+simply SQL Parser for Go ( powered by vitess and TiDB )
 
 <a name="yacc-examples"/>**yacc-examples** (Go)  
 https://github.com/go-sqlparser/yacc-examples  
