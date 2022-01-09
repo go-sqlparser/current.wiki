@@ -25,3 +25,22 @@ In the mean time most parser writers either hand crafted an LL(1) parser or used
 In 2010 Scott and Johnstone published a practical algorithm for generalised LL (GLL) recognition \[Scott 2010\], which could handle all context free grammars. Their 2012 paper \[Scott 2012\] describes GLL parse-tree generation, which is necessary for a functional parser. In a 2019 paper with Van Binsbergen \[Scott 2019\] they described a variant of the GLL algorithm that represents the parse forest as a set of binary subtrees.
 
 For many years I have disliked the ad hoc conflict resolution required to parse practical languages with a single token look-ahead, be it by LL(1) or LR(1). In 2019 I implemented a GLL parser generator for the \[Scott 2019\] technique. This compiler generator, which also generates a linear-time FSA lexer for the tokens of the same grammar, is available as open source ([gogll](https://github.com/goccmack/gogll)). Since 2020 gogll generates code for both Go and Rust.
+
+
+### golang uses a handwritten recursive decent parser and handwritten lexer
+https://news.ycombinator.com/item?id=19008781
+
+golang uses a handwritten recursive decent parser and handwritten lexer.
+- https://github.com/golang/gofrontend/blob/master/go/parse.cc 
+- https://github.com/golang/gofrontend/blob/master/go/lex.cc
+
+I can't think of a single major tool that uses ANTLR or bison. I say that being a huge ANTLR fan. Parser/lexer generators are really easy to use for DSLs but for real languages and tools, they're too heavyweight and constraining.
+
+That's the gccgo frontend; the more usual Go compiler is here: https://github.com/golang/go/tree/master/src/cmd/compile/internal/syntax  
+It's still handwritten though so your point stands.
+
+* GCC used to use bison. I don't think GCC became a major project recently. But you're correct that recursive descent is more efficient. Not everything is efficiency though (parsers are usually 1% of compile time since they're dirt cheap compared to code generator and especially static analyzer and optimizer). Bison makes parsing extremely simple. I can't see why anyone would use recursive descent unless they're a super major project and need to squeeze every ms. (gnulinux on Jan 27, 2019)
+  - A big part of why tools move away from Bison and ANTLR isn’t performance, but UX (especially error reporting) (wwright on Jan 27, 2019)
+    * In my experience recursive descent doesn't have any better error reporting than Bison or ANTLR. Parser combinators are much better if error reporting is what you're aiming for. Also, for LALR/LR parsers like Bison/ANTLR, the canonical trick is to encode errors in your grammar, which really isn't a huge deal. E.g. in pseudocode ...  (gnulinux on Jan 27, 2019)
+
+
