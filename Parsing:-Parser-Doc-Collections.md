@@ -8,6 +8,10 @@
 ### History on Parsers
 https://goccmack.github.io/posts/2020-05-31_gogll/
 
+- Most well-known parsing techniques, such as: LL(1)/LL(*) (ANTLR), LALR (Yacc) or LR(1) (gocc), handle only a subset of context-free grammars and can fail unpredictably when hidden left recursion occurs in the grammar. 
+- Generalised LL (GLL) parsing [Scott 2010,2012] is a parsing technique that that can handle any context-free grammar. It parses from left to right and **_produces a parse forest_** containing **_all valid parse trees_**.
+- Generalised LR (GLR) parsers [Grune 2008] also handle all context-free grammars but are more complex to implement than GLL.
+
 The signature achievement of Computer Science is the theory of Computation (see \[Sipser 2013\] for a comprehensive introduction), comprising: automata and languages; computability theory; and complexity theory.
 
 The quest for practical parsing algorithms for context-free languages led to the landmark 1965 paper by Knuth \[Knuth 1965\] on LR(k) languages.
